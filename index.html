@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Web Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+        }
+        .card {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+    <p>Simple HTML + CSS Example</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>About Me</h2>
+        <p>Hello! This is a basic HTML webpage created using simple tags and CSS styling.</p>
+        <button onclick="showMessage()">Click Me</button>
+    </div>
+
+    <div class="card">
+        <h2>My Subjects</h2>
+        <ul>
+            <li>Forensic Science</li>
+            <li>Molecular Biology</li>
+            <li>Cyber Security</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 My Website | Designed by You</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Hello! You clicked the button.");
+    }
+</script>
+
+</body>
+</html>
